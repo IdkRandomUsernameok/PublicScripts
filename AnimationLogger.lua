@@ -2,7 +2,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------
 -- Animation Logger v2
--- Written by: ruminationpainkiller
+-- Written by: .kingdream
 --
 -- Notice:
 -- YOU CAN ONLY EXPORT IDS IN THE GAME YOU ORIGINALLY
